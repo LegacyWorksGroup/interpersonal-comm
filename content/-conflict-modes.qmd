@@ -14,6 +14,8 @@ When we find ourselves in conflict, our behavior can be described along two dime
 
 Combining the two gives five modes of handling conflict. None of them is right or wrong. Each is useful in some situations and costly in others. Most of us use all five, but we tend to reach for one or two first, often out of habit, personality, or what worked for us in the past.
 
+<img src="images/TKI-modes.png" alt="Two-axis diagram of the five Thomas-Kilmann conflict modes. The vertical axis is assertiveness (meeting my own concerns), from low to high. The horizontal axis is cooperativeness (meeting the other person's concerns), from low to high. Competing is in the top left (high assertiveness, low cooperativeness), collaborating is in the top right (high on both), compromising is in the center, avoiding is in the bottom left (low on both), and accommodating is in the bottom right (low assertiveness, high cooperativeness)." width="80%"/>
+
 | **Mode** | **What it looks like** | **Lean in when...** | **Watch for...** |
 | --- | --- | --- | --- |
 | **Competing** <br> *assertive, less cooperative* | Holding to your view and pushing for it | A quick, decisive call is needed; an unpopular decision has to be made and owned; people, values, or commitments need protecting | Others stop raising concerns or bringing you bad news; you win the point and lose the relationship |
@@ -27,9 +29,9 @@ Combining the two gives five modes of handling conflict. None of them is right o
 :::{.callout-note icon="false" collapse="false"}
 ### {{< fa handshake >}} Collaborating Isn't Consensus
 
-Collaborating means working together to understand everyone's concerns and look for solutions that meet them. It does **not** mean everyone has to fully agree before anything moves forward, or that everyone gets a vote. A team can collaborate deeply and still be clear about who makes the final call.
+Collaborating means working together to understand everyone's concerns and look for solutions that meet them. It is a mode of navigating conflict, but it doesn't prescribe a particular decision making model. It does **not** mean everyone has to fully agree before anything moves forward, or that everyone necessarily gets a vote. Ultimately, one person may have the authority to decide. A team can collaborate deeply as they navigate disagreement and still be clear about who makes the final call.
 
-It also helps to distinguish **agreement** from **alignment**. Agreement can be surface-level: people say yes in the meeting. Alignment is a real, shared commitment to the decision. Decisions made without alignment tend to erode over time, as people quietly work around them. Effective processes surface questions and concerns *before* deciding, so that a decision, once made, sticks. (Adapted from [SSECR Module 3](https://lter.github.io/ssecr/module-03.html), LTER Network, CC BY-SA 4.0.)
+It also helps to distinguish **agreement** from **alignment**. Agreement can be surface-level: people may say yes in the meeting (or remain silent). But true alignment is a real, shared commitment to the decision. Decisions made without alignment tend to erode over time, as people quietly work around them. Effective processes surface questions and concerns *before* deciding, so that a decision, once made, sticks. (Adapted from [SSECR Module 3](https://lter.github.io/ssecr/module-03.html), LTER Network, CC BY-SA 4.0.)
 :::
 
 ### Tool Highlight: Conflict Styles Profile
@@ -38,7 +40,7 @@ In the session, we'll use a free 15-statement self-assessment based on the Thoma
 
 1. Open the [Conflict Styles Profile](conflict-styles.html) and choose English or Español.
 2. From the tool, open the [15 statements](https://www.unf.edu/deanofstudents/resolution/conflict-management-styles-assessment.html) on the University of North Florida site. Rate each one from 1 (rarely) to 5 (always), thinking about how you've handled conflict over the past six months.
-3. Enter your ratings in the tool. It shows your score for all five modes, your go-to and least-used modes, and what to watch for with each.
+3. Enter your ratings in the tool, then select **See my results**. It shows your score for all five modes, your go-to and least-used modes, and what to watch for with each.
 
 Each mode is scored from 3 to 15. The tool groups scores into rough bands (high, middle, low) so you can see what you overuse and underuse. **These bands are a guide for reflection, not a comparison with other people**, and this is not the official Thomas-Kilmann Instrument. Nothing you enter is saved or sent anywhere.
 
