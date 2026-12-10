@@ -1,0 +1,93 @@
+## Patterns: Over- and Underuse
+
+:::{.callout-note icon="false" collapse="true"}
+## {{< fa video >}} Section Recording
+
+_Relevant recording to be added; stay tuned!_
+
+:::
+
+Every mode is a tool. Problems come less from using any one mode than from using it **too much**, reaching for it out of habit even when the situation calls for something else, or **too little**, leaving it out of our repertoire when it's exactly what's needed.
+
+| **Mode** | **Signs of overuse** | **Signs of underuse** |
+| --- | --- | --- |
+| **Competing** | Others stop raising concerns or bringing you bad news; you win the point and lose the relationship or the learning | Important views, including yours, go unspoken; decisions drag or stall because no one will make the call |
+| **Collaborating** | Small issues get big meetings and time runs out; everyone weighs in, but it's unclear who makes the final call, so decisions stall | Creative options are missed; people comply but don't commit |
+| **Compromising** | Splitting the difference becomes a habit and better options go unexplored; people horse trade instead of seeking broader solutions | Disputes drag on with no settlement; it's hard to make or accept reasonable concessions |
+| **Avoiding** | Issues build up and resurface bigger; decisions get made by default; people walk on eggshells | You get pulled into too many fights; it's hard to let small things go or pick your battles |
+| **Accommodating** | Your ideas and needs don't get airtime; quiet resentment builds and your influence fades | Others see you as rigid; it's hard to admit a mistake or let others win one |
+
+: Signs of over- and underuse {tbl-colwidths="[18,41,41]"}
+
+### Team Patterns
+
+Teams have patterns too. When most people on a team share the same go-to modes, those modes shape the team's culture, for better and for worse. A few examples:
+
+- A team that leans toward **competing** may make decisions quickly, but quieter members may stop offering dissent, and the team may miss what they know.
+- A team that leans toward **avoiding and accommodating** may feel warm and supportive, but tough issues can linger under the surface, and people may leave meetings with concerns they never voiced.
+- A team that leans toward **collaborating** may produce creative, well-supported solutions, but may spend more time than an issue deserves and struggle to close.
+
+Knowing a team's pattern helps it plan. A team that tends to avoid might close each meeting by asking, "What hasn't been said yet?" A team that tends to compete might agree to hear from everyone before anyone argues for a solution. The goal isn't to change who you are, but to **widen your range** so the team can choose the mode that fits the moment.
+
+### The Neutral Facilitator Habit
+
+Many of us spend our working days in a particular role: the neutral facilitator who holds space for others' disagreements, helps everyone feel heard, and steers toward collaborative outcomes. Those are real strengths. But habits from our professional role can follow us into our own conflicts, where we may find ourselves holding space when we need to take a position, or smoothing things over when something needs to be named.
+
+*What does your facilitator habit do to how you handle your own conflicts?*
+
+::::{.callout-warning icon="false"}
+### {{<fa rocket >}} Activity: Speed vs. Trust
+
+:::{.panel-tabset}
+### **Part 1** The Scenario
+
+Six months into a collaborative planning process, the group has agreed on shared goals and is halfway through gathering input from partners and community members. Today's meeting was planned to review what the group has heard so far and to start drafting criteria for choosing projects.
+
+Instead, a large conservation NGO arrives with a fully drafted list of priority projects and asks the group to adopt it today so it can start applying for funding next month. Its director keeps pushing for a vote: "We've talked enough; the landscape can't wait."
+
+Several partners go quiet. One of them sends you a private message: she's uncomfortable with some of the proposed priorities and needs to run this by her team before agreeing to anything.
+
+You're the facilitator, and the meeting has 20 minutes left.
+
+### **Part 2** Discussion
+
+As a whole group (8 min):
+
+1. What mode is the director using? What need is behind it?
+2. What would the cost be of overusing that mode here, and of the group overusing avoiding?
+3. As the facilitator, which mode is pulling at you right now: accommodating the director, avoiding the conflict, competing to hold the line?
+4. What would moving at the speed of trust look like, while still taking the director's deadline seriously?
+
+### **Part 3** What Was Going On
+
+The director has a real deadline: a state funding window closes in six weeks, and her board is pressing for results. She thinks she's being helpful by doing the work up front.
+
+Some of the smaller partners have seen this before with large outside groups, and they are deciding how much to trust the process.
+
+*Does knowing this change how you'd respond?*
+:::
+::::
+
+::::{.callout-warning icon="false"}
+### {{<fa rocket >}} Activity: Your Go-To and Your Stretch
+
+:::{.panel-tabset}
+### **Part 1** Reflect
+
+On your own (5 min), look back at your profile.
+
+- *Your go-to mode:* When does it serve you well? When has it cost you, or others?
+- *Your stretch mode:* Where might it help you right now? What makes it hard to use?
+- *Where does your profile shift?* Do you handle conflict differently with your own team, with clients, or in collaboratives you facilitate?
+
+### **Part 2** Draft a Personal Commitment
+
+In groups of 3 (12 min), each person shares one insight from their reflection (2 min each). Then, on your own, draft one personal commitment in this form:
+
+> **When** [situation], **I will** [behavior].
+
+For example: *"When I notice I'm letting something slide to keep the peace, I will name it within a week."* Or: *"When I feel strongly about a decision, I will ask for others' concerns before I argue my case."*
+
+Share your draft with your group. Group members: is it specific enough that you could tell whether it happened?
+:::
+::::

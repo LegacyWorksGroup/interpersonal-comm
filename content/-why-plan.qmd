@@ -1,0 +1,70 @@
+## Why Plan for Conflict?
+
+:::{.callout-note icon="false" collapse="true"}
+## {{< fa video >}} Section Recording
+
+_Relevant recording to be added; stay tuned!_
+
+:::
+
+In the first session, we asked: *What do I need, what do you need, and how do we agree to work together so everyone can do their best?* In the second, we practiced saying what needs to be said and hearing what the other person needs us to hear. This session moves from single conversations to **patterns**: the ways each of us, and our teams, tend to handle conflict, and how we can prepare for it before it shows up.
+
+This session is organized around a single question:
+
+> **When we disagree, how do we choose a response that fits the moment, and work through it so the relationship and the work both come out stronger?**
+
+### Conflict Is Normal
+
+Conflict is a natural part of working with other people, especially people who bring different perspectives, priorities, and responsibilities to the table. That diversity is exactly what makes collaboration valuable, and it guarantees some friction.
+
+Research on team development describes a predictable "storming" stage, when early politeness gives way to real differences about goals, roles, and ways of working (Tuckman 1965). Teams that move through it to productive work are usually the ones that have agreed on shared norms and processes. A modest early investment in how you'll work together pays off later.
+
+Conflict itself is neutral. It can spark creativity, surface better ideas, and deepen trust. It can also drain energy, damage relationships, and stall the work. **The difference lies in how it's handled.** Ignoring a conflict rarely makes it go away; it usually makes it harder to resolve later.
+
+### Check the Structure First
+
+Not all tension is interpersonal. A lot of what feels like conflict between people comes from **unclear roles, unclear decision rights, or unspoken expectations**. Two people can be frustrated with each other when the real problem is that no one ever agreed who decides.
+
+Before treating a conflict as a relationship problem, it's worth asking:
+
+- *Do we agree on who is responsible for this, and who makes the final call?*
+- *Do we have a shared understanding of what we expect from each other?*
+- *Is there a working agreement that covers this, and is it being followed?*
+
+If the answer to any of these is no, the most helpful move may be to clarify the structure, not to fix the relationship. (See [working agreements](understanding.qmd#working-agreements) from Session 1.)
+
+### Ground Rules for Today
+
+Talking about how we handle conflict can feel personal. For this session, we'll use a few simple ground rules:
+
+- **Patterns, not people.** Talk about patterns you notice, not about specific colleagues.
+- **Speak from your own experience.**
+- **Share what you choose.** Passing is always fine.
+- **What's said here stays here; what's learned leaves.**
+
+:::{.callout-note icon="false" collapse="false"}
+### {{< fa file-pen >}} Pre-work (optional): A Disagreement That Went Well
+
+Before the session, think of a time on any team, at LWG or elsewhere, when a disagreement went well and you ended up somewhere better than where you started. Choose a story you'd be comfortable telling a colleague. We'll start with it.
+:::
+
+::::{.callout-warning icon="false"}
+### {{<fa rocket >}} Activity: Conflict Handled Well
+
+:::{.panel-tabset}
+### **Part 1** Reflect
+
+On your own (2 min), bring to mind a time when a disagreement went well and you ended up somewhere better. Jot down a few notes:
+
+- *What was the disagreement about?*
+- *What did you, or others, do that helped?*
+
+### **Part 2** Pair Share
+
+With a partner (6 min, 3 min each), share your story. Listeners: ask what they or others did that helped.
+
+### **Part 3** Ingredients
+
+Back in the main room, add one ingredient for conflict handled well to the chat. What made the difference?
+:::
+::::

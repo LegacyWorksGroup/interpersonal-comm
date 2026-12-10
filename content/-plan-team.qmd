@@ -1,0 +1,97 @@
+## Planning for Conflict as a Team
+
+:::{.callout-note icon="false" collapse="true"}
+## {{< fa video >}} Section Recording
+
+_Relevant recording to be added; stay tuned!_
+
+:::
+
+The best time to decide how you'll handle conflict is before you're in one. When things are calm, people can think clearly about what they need, agree on a fair process, and build the habits that make hard conversations easier.
+
+### A Checklist for Planning Ahead
+
+Teams, client engagements, and collaboratives that handle conflict well tend to have a few things in place:
+
+- [ ] **Working agreements** that describe how you'll show up with and for each other
+- [ ] **A written plan for how you'll handle conflict**, agreed on together
+- [ ] **A backup plan**, including what happens if a partner needs to step back or a collaboration needs to end
+- [ ] **Clear roles and decision rights**, including a fallback for when decision-makers can't agree
+- [ ] **Known sources of support**, such as a trusted colleague, supervisor, or neutral third party, and a shared understanding of when to use them
+- [ ] **Regular check-ins** to review whether your agreements are working and adjust them
+- [ ] **Low-stakes practice**, so that working through disagreement is familiar before the stakes are high
+
+_Adapted from [SSECR Module 3](https://lter.github.io/ssecr/module-03.html#navigating-conflict), LTER Network, CC BY-SA 4.0._
+
+### Conflict Commitments
+
+A conflict commitment is a working agreement about how you'll handle disagreement. The [ingredients of a good agreement](understanding.qmd#ingredients-of-a-good-agreement) from Session 1 apply: specific and behavioral, tied to a real need, plans for exceptions, co-created, and revisited. A helpful format is:
+
+> **When** [situation], **we will** [behavior].
+
+Some examples:
+
+- *When something feels off between us, we will raise it directly with the person involved within a week, before it comes up anywhere else.*
+- *When a decision affects partners who aren't in the room, we will name who needs to be consulted and give them time to weigh in before we decide.*
+- *When a conversation gets heated, anyone can call a 15-minute pause, and we will come back to it the same day.*
+- *When we have hard feedback to give, we will do it live, by call or in person, not by email or chat.*
+- *When decision-makers can't agree, we will use the fallback we named in advance.*
+
+### Ground Rules for Hard Conversations
+
+Teams can also agree on how they'll show up once a hard conversation is underway. Here is a starting set to adapt:
+
+**How we speak**
+
+- **Speak for yourself.** Use "I" statements, and separate data from story.
+- **Reflect before responding.** "What I heard is... did I get it?"
+- **Curiosity first.** Ask before assuming.
+
+**How we stay**
+
+- **One event at a time.** Focus on one situation and its impacts at a time.
+- **Name the pull.** Say it aloud when you notice yourself wanting to avoid or give in.
+- **Pause, don't exit.** Ask for a break, then come back.
+
+**How we protect each other**
+
+- **No side channels.** Go to the person directly.
+- **Equal standing in the conversation.** Check your titles at the door.
+- **What's said here stays here.** The learning leaves.
+
+### Calling a Rumble
+
+Brené Brown uses the word **rumble** for a conversation where everyone agrees, up front, to lean into the discomfort instead of away from it: to stay curious and generous, to stick with the messy middle, to take a break and come back if needed, and to own their part. Naming it ("Can we rumble on this?") signals that this is a real conversation about something that matters, not a quick check-in, and that everyone has agreed to show up for it that way.
+
+A team can make calling a rumble one of its conflict commitments: an agreed way for anyone to say, *this needs a real conversation, and here's how we'll have it.*
+
+::::{.callout-warning icon="false"}
+### {{<fa rocket >}} Activity: Draft Your Conflict Commitments
+
+:::{.panel-tabset}
+### **Part 1** Reflect
+
+On your own (3 min), think about a team, client engagement, or collaborative you're part of. Looking at your profile and the patterns we discussed:
+
+- *What tends to happen there when people disagree?*
+- *What commitment would make the biggest difference?*
+
+### **Part 2** Draft and Sort
+
+In groups of 3 to 4 (12 min):
+
+1. Each person shares one idea (1 min each).
+2. Together, draft 2 to 3 commitments in **When [situation] / we will [behavior]** form.
+3. Sort each into where you'd use it: **My team**, **A client or collaborative**, or **Me** (a personal commitment).
+
+### **Part 3** Test and Share
+
+Test each commitment with three questions:
+
+- *Could we live with this?*
+- *Who does it depend on?*
+- *How would we know it's working?*
+
+Pick one to share with the whole group.
+:::
+::::
