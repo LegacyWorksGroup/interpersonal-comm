@@ -21,9 +21,11 @@ Research on team development describes a predictable "storming" stage, when earl
 
 Conflict itself is neutral. It can spark creativity, surface better ideas, and deepen trust. It can also drain energy, damage relationships, and stall the work. **The difference lies in how it's handled.** Ignoring a conflict rarely makes it go away; it usually makes it harder to resolve later.
 
+<img src="images/team-stages.png" alt="Diagram of the stages of team development: forming, storming, norming, performing, and adjourning." width="80%"/>
+
 ### Check the Structure First
 
-Not all tension is interpersonal. A lot of what feels like conflict between people comes from **unclear roles, unclear decision rights, or unspoken expectations**. Two people can be frustrated with each other when the real problem is that no one ever agreed who decides.
+Not all tension is interpersonal. A lot of what feels like conflict between people in the work place or on collaborative teams comes from **unclear roles, unclear decision rights, or unspoken expectations**. Two people can be frustrated with each other when the real problem is that the team never agreed who has the authority to decide.
 
 Before treating a conflict as a relationship problem, it's worth asking:
 
@@ -31,7 +33,7 @@ Before treating a conflict as a relationship problem, it's worth asking:
 - *Do we have a shared understanding of what we expect from each other?*
 - *Is there a working agreement that covers this, and is it being followed?*
 
-If the answer to any of these is no, the most helpful move may be to clarify the structure, not to fix the relationship. (See [working agreements](understanding.qmd#working-agreements) from Session 1.)
+If the answer to any of these is no, the most helpful move may be to clarify the structure. (See [working agreements](understanding.qmd#working-agreements) from Session 1.)
 
 ### Ground Rules for Today
 
@@ -45,7 +47,7 @@ Talking about how we handle conflict can feel personal. For this session, we'll 
 :::{.callout-note icon="false" collapse="false"}
 ### {{< fa file-pen >}} Pre-work (optional): A Disagreement That Went Well
 
-Before the session, think of a time on any team, at LWG or elsewhere, when a disagreement went well and you ended up somewhere better than where you started. Choose a story you'd be comfortable telling a colleague. We'll start with it.
+Before the session, think of a time on any team, at LWG or elsewhere, when a disagreement went well and you ended up somewhere better than where you started. What enabled this success? Choose a story you'd be comfortable telling a colleague. We'll start with it.
 :::
 
 ::::{.callout-warning icon="false"}
