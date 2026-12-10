@@ -22,7 +22,7 @@ Roger Fisher, William Ury, and Bruce Patton's *Getting to Yes* offers four princ
 
 Positions are usually where a conflict starts. They tend to be fixed and mutually exclusive: if I get mine, you don't get yours. Interests sit underneath. They are the needs, concerns, hopes, and fears that make a position feel important. Two people with opposing positions often share some interests, and their other interests are frequently compatible. That is where common ground and new options live. (This is the same idea as needs vs. strategies from [Session 2](courage.qmd).)
 
-<img src="images/position-interest.jpg" alt="Illustration of an iceberg. The small tip above the waterline is labeled 'Position: your what.' The larger mass below the waterline is labeled 'Interest: your why.'" width="80%"/>
+<img src="images/positions-interests.jpg" alt="Illustration of an iceberg. The small tip above the waterline is labeled 'Position: your what.' The larger mass below the waterline is labeled 'Interest: your why.'" width="80%"/>
 
 _Image: [Vecteezy.com](https://www.vecteezy.com)_
 
