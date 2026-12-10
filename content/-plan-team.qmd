@@ -17,7 +17,7 @@ Teams, client engagements, and collaboratives that handle conflict well tend to 
 - [ ] **A written plan for how you'll handle conflict**, agreed on together
 - [ ] **A backup plan**, including what happens if a partner needs to step back or a collaboration needs to end
 - [ ] **Clear roles and decision rights**, including a fallback for when decision-makers can't agree
-- [ ] **Known sources of support**, such as a trusted colleague, supervisor, or neutral third party, and a shared understanding of when to use them
+- [ ] **Known sources of support**, such as a trusted colleague, supervisor, or neutral third party who can be called upon to mediate a conflict, and a shared understanding of when to use them
 - [ ] **Regular check-ins** to review whether your agreements are working and adjust them
 - [ ] **Low-stakes practice**, so that working through disagreement is familiar before the stakes are high
 
