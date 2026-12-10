@@ -67,6 +67,9 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 .count{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px;flex-wrap:wrap}
 .mapbox{background:var(--field);border-radius:18px;padding:clamp(12px,2vw,20px);position:sticky;top:12px}
 .mapbox .fig{min-height:380px}
+.wait{min-height:300px;display:grid;align-content:center;justify-items:start;gap:12px;padding:clamp(8px,2vw,24px)}
+.wait p{margin:0;max-width:44ch}
+[hidden]{display:none!important}
 .bars{margin-top:14px;display:grid;gap:8px}
 .bar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 5.5em;gap:10px;align-items:center;font-size:15px}
 .track{height:14px;background:light-dark(#fff,#0b1f15);border-radius:99px;overflow:hidden}
@@ -82,9 +85,16 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
    <div class="scale muted"><span data-t="rarely">1 rarely</span><span data-t="always">5 always</span></div>
    <div class="count"><span id="progress" class="muted"></span><button class="btn" id="clear" data-t="clear">Clear answers</button></div>
   </div>
-  <div class="mapbox" aria-live="polite">
-   <div class="fig"><svg id="map" role="img" aria-label="Conflict styles map"></svg></div>
-   <div class="bars" id="bars"></div>
+  <div class="mapbox" id="mapbox" aria-live="polite">
+   <div class="wait" id="wait">
+    <h3 data-t="waitTitle">Your results will appear here</h3>
+    <p data-t="waitBody">Answer all 15 statements, then select See my results. Go with your first instinct; there are no right or wrong answers.</p>
+    <button class="btn solid" id="reveal" disabled data-t="reveal">See my results</button>
+   </div>
+   <div id="results" hidden>
+    <div class="fig"><svg id="map" role="img" aria-label="Conflict styles map"></svg></div>
+    <div class="bars" id="bars"></div>
+   </div>
   </div>
  </div>
 </section>
@@ -138,12 +148,12 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 {
 const MODES=['competing','collaborating','compromising','avoiding','accommodating'];
 const ITEMS={competing:[1,9,12],accommodating:[2,7,11],compromising:[3,6,15],avoiding:[4,8,14],collaborating:[5,10,13]};
-const POS={competing:[.17,.18],collaborating:[.83,.18],compromising:[.5,.5],avoiding:[.17,.82],accommodating:[.83,.82]};
+const POS={competing:[.17,.15],collaborating:[.83,.15],compromising:[.5,.44],avoiding:[.17,.7],accommodating:[.83,.7]};
 const T={
-en:{title:"Conflict Styles Profile",intro:"Everyone uses all five ways of handling conflict. This tool shows which ones you reach for most, and which you may be underusing.",openQuiz:"Open the 15 statements ↗",howto:"Rate each statement there from 1 (rarely) to 5 (always), thinking of the past six months. Then enter your numbers here.",rarely:"1 rarely",always:"5 always",clear:"Clear answers",readTitle:"Your read-out",readNote:"Scores run from 3 to 15 per style. High is 12–15, middle 7–11, low 3–6. These bands are a rough guide, not a comparison with other people. Every style has its time and place.",groupTitle:"For the group poll",groupIntro:"When the facilitator opens the anonymous Zoom poll, choose the band shown here for each style. Nothing on this page is saved or sent anywhere.",pollWait:"Your bands will appear here once all 15 statements are answered.",high:"High",mid:"Middle",low:"Low",credit:"The 15 statements are an adaptation by Reginald (Reg) Adkins, Ph.D. (Elemental Truths blog), published by the University of North Florida and based on the Thomas-Kilmann conflict model. This page holds only the scoring and is not the official Thomas-Kilmann Instrument. LegacyWorks Group · Interpersonal Communication series.",
-stmt:"Statement",answered:n=>`${n} of 15 answered`,done:"All 15 answered",assert:"More assertive",coop:"More cooperative",emptyRead:"Answer all 15 statements to see your read-out.",goTo:"Your go-to",stretch:"Your stretch",tie:"tied",leanIn:"Lean in when",thinkTwice:"Watch for overuse",under:"Signs you may be underusing it",tryIt:"Try it this week",},
-es:{title:"Perfil de estilos de conflicto",intro:"Todas las personas usamos las cinco formas de manejar un conflicto. Esta herramienta muestra cuáles usas más y cuáles podrías estar usando poco.",openQuiz:"Abrir las 15 afirmaciones ↗",howto:"Califica ahí cada afirmación del 1 (casi nunca) al 5 (siempre), pensando en los últimos seis meses. Luego escribe tus números aquí. (El cuestionario está en inglés.)",rarely:"1 casi nunca",always:"5 siempre",clear:"Borrar respuestas",readTitle:"Tus resultados",readNote:"Cada estilo va de 3 a 15 puntos. Alto es 12–15, medio 7–11 y bajo 3–6. Estos rangos son una guía aproximada, no una comparación con otras personas. Cada estilo tiene su momento y su lugar.",groupTitle:"Para la encuesta del grupo",groupIntro:"Cuando la persona facilitadora abra la encuesta anónima de Zoom, elige el rango que aparece aquí para cada estilo. Nada en esta página se guarda ni se envía.",pollWait:"Tus rangos aparecerán aquí cuando respondas las 15 afirmaciones.",high:"Alto",mid:"Medio",low:"Bajo",credit:"Las 15 afirmaciones son una adaptación de Reginald (Reg) Adkins, Ph.D. (blog Elemental Truths), publicada por la University of North Florida y basada en el modelo de conflicto de Thomas-Kilmann. Esta página solo calcula los puntajes y no es el instrumento oficial Thomas-Kilmann. LegacyWorks Group · Serie de Comunicación Interpersonal.",
-stmt:"Afirmación",answered:n=>`${n} de 15 respondidas`,done:"Las 15 respondidas",assert:"Más asertivo",coop:"Más cooperativo",emptyRead:"Responde las 15 afirmaciones para ver tus resultados.",goTo:"Tu estilo habitual",stretch:"Tu reto",tie:"empate",leanIn:"Úsalo cuando",thinkTwice:"Cuidado con usarlo de más",under:"Señales de que lo usas poco",tryIt:"Pruébalo esta semana",}};
+en:{title:"Conflict Styles Profile",intro:"Everyone uses all five ways of handling conflict. This tool shows which ones you reach for most, and which you may be underusing.",openQuiz:"Open the 15 statements ↗",howto:"Rate each statement there from 1 (rarely) to 5 (always), thinking of the past six months. Then enter your numbers here.",rarely:"1 rarely",always:"5 always",clear:"Clear answers",readTitle:"Your read-out",readNote:"Scores run from 3 to 15 per style. High is 12–15, middle 7–11, low 3–6. These bands are a rough guide, not a comparison with other people. Every style has its time and place.",groupTitle:"For the group poll",groupIntro:"When the facilitator opens the anonymous Zoom poll, choose the band shown here for each style. Nothing on this page is saved or sent anywhere.",pollWait:"Your bands will appear here after you select See my results.",high:"High",mid:"Middle",low:"Low",credit:"The 15 statements are an adaptation by Reginald (Reg) Adkins, Ph.D. (Elemental Truths blog), published by the University of North Florida and based on the Thomas-Kilmann conflict model. This page holds only the scoring and is not the official Thomas-Kilmann Instrument. LegacyWorks Group · Interpersonal Communication series.",
+stmt:"Statement",answered:n=>`${n} of 15 answered`,done:"All 15 answered",assert:"More assertive",coop:"More cooperative",emptyRead:"Answer all 15 statements and select See my results to see your read-out.",waitTitle:"Your results will appear here",waitBody:"Answer all 15 statements, then select See my results. Go with your first instinct; there are no right or wrong answers.",reveal:"See my results",ready:"All 15 answered. Select See my results.",goTo:"Your go-to",stretch:"Your stretch",tie:"tied",leanIn:"Lean in when",thinkTwice:"Watch for overuse",under:"Signs you may be underusing it",tryIt:"Try it this week",},
+es:{title:"Perfil de estilos de conflicto",intro:"Todas las personas usamos las cinco formas de manejar un conflicto. Esta herramienta muestra cuáles usas más y cuáles podrías estar usando poco.",openQuiz:"Abrir las 15 afirmaciones ↗",howto:"Califica ahí cada afirmación del 1 (casi nunca) al 5 (siempre), pensando en los últimos seis meses. Luego escribe tus números aquí. (El cuestionario está en inglés.)",rarely:"1 casi nunca",always:"5 siempre",clear:"Borrar respuestas",readTitle:"Tus resultados",readNote:"Cada estilo va de 3 a 15 puntos. Alto es 12–15, medio 7–11 y bajo 3–6. Estos rangos son una guía aproximada, no una comparación con otras personas. Cada estilo tiene su momento y su lugar.",groupTitle:"Para la encuesta del grupo",groupIntro:"Cuando la persona facilitadora abra la encuesta anónima de Zoom, elige el rango que aparece aquí para cada estilo. Nada en esta página se guarda ni se envía.",pollWait:"Tus rangos aparecerán aquí después de seleccionar Ver mis resultados.",high:"Alto",mid:"Medio",low:"Bajo",credit:"Las 15 afirmaciones son una adaptación de Reginald (Reg) Adkins, Ph.D. (blog Elemental Truths), publicada por la University of North Florida y basada en el modelo de conflicto de Thomas-Kilmann. Esta página solo calcula los puntajes y no es el instrumento oficial Thomas-Kilmann. LegacyWorks Group · Serie de Comunicación Interpersonal.",
+stmt:"Afirmación",answered:n=>`${n} de 15 respondidas`,done:"Las 15 respondidas",assert:"Más asertivo",coop:"Más cooperativo",emptyRead:"Responde las 15 afirmaciones y selecciona Ver mis resultados para ver tus resultados.",waitTitle:"Aquí aparecerán tus resultados",waitBody:"Responde las 15 afirmaciones y luego selecciona Ver mis resultados. Sigue tu primera intuición; no hay respuestas correctas ni incorrectas.",reveal:"Ver mis resultados",ready:"Las 15 respondidas. Selecciona Ver mis resultados.",goTo:"Tu estilo habitual",stretch:"Tu reto",tie:"empate",leanIn:"Úsalo cuando",thinkTwice:"Cuidado con usarlo de más",under:"Señales de que lo usas poco",tryIt:"Pruébalo esta semana",}};
 const M={
 en:{competing:{n:"Competing",d:"Assertive and less cooperative: you hold to your own view and push for it.",lean:["A quick, decisive call is needed, as in an emergency","An unpopular decision is necessary and someone has to own it","You need to protect people, values or commitments from being run over"],over:["Others stop raising concerns or bringing you bad news","You win the point and lose the relationship or the learning"],under:["Important views, including yours, go unspoken","Decisions drag or stall because no one will make the call"],tryIt:"Before the next decision you care about, state your view plainly and say what you need, without softening it away."},
 collaborating:{n:"Collaborating",d:"Assertive and cooperative: you work with others to find a solution that fully meets everyone's concerns.",lean:["Both sides' concerns are too important to trade away","You need to combine different knowledge and perspectives","The decision only works with real buy-in","Hard feelings need working through"],over:["Small issues get big meetings; time runs out","Everyone weighs in, but it's unclear who makes the final call, so decisions stall"],under:["Creative options are missed","People comply but don't commit"],tryIt:"Pick one live disagreement and ask the other party, \"What matters most to you here?\" before proposing anything."},
@@ -166,6 +176,7 @@ const t=k=>T[lang][k];
 const band=v=>v>=12?'high':v>=7?'mid':'low';
 const scores=()=>{const o={};MODES.forEach(m=>{o[m]=ITEMS[m].reduce((a,i)=>a+ans[i],0)});return o};
 const nDone=()=>ans.slice(1).filter(Boolean).length;
+let shown=store.get('cs-shown')==='1'&&nDone()===15;
 
 function buildEntry(){
  let h='';
@@ -182,7 +193,8 @@ $('entry').addEventListener('click',e=>{
  b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(+x.dataset.v===ans[i])));
  store.set('cs-ans',JSON.stringify(ans));update();
 });
-$('clear').addEventListener('click',()=>{ans=Array(16).fill(0);store.set('cs-ans',JSON.stringify(ans));buildEntry();update()});
+$('clear').addEventListener('click',()=>{ans=Array(16).fill(0);shown=false;store.set('cs-shown','0');store.set('cs-ans',JSON.stringify(ans));buildEntry();update()});
+$('reveal').addEventListener('click',()=>{if(nDone()!==15)return;shown=true;store.set('cs-shown','1');update();try{$('mapbox').scrollIntoView({behavior:'smooth',block:'start'})}catch(e){}});
 
 const map=$('map');
 function drawMap(){
@@ -207,7 +219,11 @@ const ro=new ResizeObserver(drawMap);ro.observe(map);
 
 function update(){
  const sc=scores(),n=nDone(),done=n===15;
- $('progress').textContent=done?t('done'):t('answered')(n);
+ if(!done&&shown){shown=false;store.set('cs-shown','0')}
+ $('progress').textContent=done?(shown?t('done'):t('ready')):t('answered')(n);
+ $('reveal').disabled=!done;
+ $('wait').hidden=shown;$('results').hidden=!shown;
+ if(!shown){$('bars').innerHTML='';map.innerHTML='';$('readBody').innerHTML=`<div class="empty">${esc(t('emptyRead'))}</div>`;renderGroup();return}
  $('bars').innerHTML=MODES.map(m=>{const have=ITEMS[m].every(i=>ans[i]),v=sc[m];
   return `<div class="bar"><span>${esc(M[lang][m].n)}</span><div class="track"><div class="fill" style="width:${have?(v/15*100).toFixed(1):0}%"></div></div><span class="band-tag">${have?`${v} · ${esc(t(band(v)))}`:'–'}</span></div>`}).join('');
  drawMap();
@@ -233,7 +249,7 @@ $('l-es').addEventListener('click',()=>{lang='es';store.set('cs-lang',lang);appl
 
 function renderGroup(){
  const sc=scores();
- if(nDone()!==15){$('grows').innerHTML=`<div class="empty" style="margin-top:0">${esc(t('pollWait'))}</div>`;return}
+ if(!shown){$('grows').innerHTML=`<div class="empty" style="margin-top:0">${esc(t('pollWait'))}</div>`;return}
  $('grows').innerHTML=MODES.map(m=>`<div class="grow"><div class="gname">${esc(M[lang][m].n)}</div><span class="pband">${esc(t(band(sc[m])))} · ${sc[m]}</span></div>`).join('');
 }
 applyLang();
