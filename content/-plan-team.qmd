@@ -71,7 +71,7 @@ A team can make calling a rumble one of its conflict commitments: an agreed way 
 :::{.panel-tabset}
 ### **Part 1** Reflect
 
-On your own (3 min), think about a team, client engagement, or collaborative you're part of. Looking at your profile and the patterns we discussed:
+On your own (2 min), think about a team, client engagement, or collaborative you're part of. Looking at your profile and the patterns we discussed:
 
 - *What tends to happen there when people disagree?*
 - *What commitment would make the biggest difference?*
@@ -92,6 +92,6 @@ Test each commitment with three questions:
 - *Who does it depend on?*
 - *How would we know it's working?*
 
-Pick one to share with the whole group.
+Pick one to share with the whole group (3 min).
 :::
 ::::

@@ -51,7 +51,7 @@ You're the facilitator, and the meeting has 20 minutes left.
 
 ### **Part 2** Discussion
 
-As a whole group (8 min):
+As a whole group (10 min):
 
 1. What mode is the director using? What need is behind it?
 2. What would the cost be of overusing that mode here, and of the group overusing avoiding?
@@ -74,7 +74,7 @@ Some of the smaller partners have seen this before with large outside groups, an
 :::{.panel-tabset}
 ### **Part 1** Reflect
 
-On your own (5 min), look back at your profile.
+On your own (4 min), look back at your profile.
 
 - *Your go-to mode:* When does it serve you well? When has it cost you, or others?
 - *Your stretch mode:* Where might it help you right now? What makes it hard to use?
@@ -82,7 +82,7 @@ On your own (5 min), look back at your profile.
 
 ### **Part 2** Draft a Personal Commitment
 
-In groups of 3 (12 min), each person shares one insight from their reflection (2 min each). Then, on your own, draft one personal commitment in this form:
+In groups of 3 (10 min), each person shares one insight from their reflection (1–2 min each). Then, on your own, draft one personal commitment in this form:
 
 > **When** [situation], **I will** [behavior].
 
