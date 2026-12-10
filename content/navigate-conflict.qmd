@@ -54,7 +54,7 @@ You'll bring these tools to your internal teams, to the clients we serve, and to
 - **Separate the people from the problem.** Be soft on the person and clear on the issue.
 - **Ask why, not just what.** Positions are where people start; interests – their underlying why – are where solutions live.
 - **Tend all three sides of the triangle.** Substance, process, and emotion all matter. An agreement that feels unfair, or that leaves someone feeling disrespected, tends to come undone.
-- **Collaborating isn't consensus.** Be explicit about who decides and how.
+- **Collaborating doesn't necessarily require consensus.** Be explicit about who decides and how.
 - **Plan for it before you need it.** Agree on how you'll handle conflict while things are calm.
 
 ::: {.callout-warning icon="false" collapse="false"}
@@ -81,6 +81,7 @@ Together they describe a cycle: understand each other, agree on how you'll work 
 - Brown, B. *Dare to Lead: Brave Work. Tough Conversations. Whole Hearts.* Random House. 2018.
 - Fisher, R., W. Ury, and B. Patton. *Getting to Yes: Negotiating Agreement Without Giving In*. 3rd ed. Penguin. 2011.
 - Moore, C. W. *The Mediation Process: Practical Strategies for Resolving Conflict*. 4th ed. Jossey-Bass. 2014.
+- Pruitt, D. G., and J. Z. Rubin. *Social Conflict: Escalation, Stalemate, and Settlement*. Random House. 1986.
 - Stone, D., B. Patton, and S. Heen. *Difficult Conversations: How to Discuss What Matters Most*. Penguin. 1999.
 - Thomas, K. W., and R. H. Kilmann. *Thomas-Kilmann Conflict Mode Instrument*. Xicom. 1974.
 - Tuckman, B. W. Developmental sequence in small groups. *Psychological Bulletin* 63(6): 384–399. 1965.
