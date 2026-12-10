@@ -18,11 +18,11 @@ Combining the two gives five modes of handling conflict. None of them is right o
 
 | **Mode** | **What it looks like** | **Lean in when...** | **Watch for...** |
 | --- | --- | --- | --- |
-| **Competing** <br> *assertive, less cooperative* | Holding to your view and pushing for it | A quick, decisive call is needed; an unpopular decision has to be made and owned; people, values, or commitments need protecting | Others stop raising concerns or bringing you bad news; you win the point and lose the relationship |
-| **Collaborating** <br> *assertive and cooperative* | Working together to find a solution that fully meets everyone's concerns | Both sides' concerns are too important to trade away; different knowledge needs to be combined; the decision only works with real buy-in; hard feelings need working through | Small issues get big meetings; everyone weighs in but it's unclear who makes the final call |
-| **Compromising** <br> *middle ground* | Each side gives something up to reach an acceptable deal | The negotiation matters, but not enough for a long process; parties with equal power want different things; a temporary fix is needed under time pressure | Splitting the difference becomes a habit and better options go unexplored |
 | **Avoiding** <br> *less assertive, less cooperative* | Setting the issue aside, postponing it, or stepping out of it | The issue is truly minor; people need time to cool down or gather information; someone else is better placed to handle it | Issues build up and resurface bigger; decisions get made by default |
 | **Accommodating** <br> *cooperative, less assertive* | Setting your own concerns aside to meet the other person's | You realize you were wrong; the issue matters much more to them; goodwill and harmony are the priority right now | Your ideas and needs don't get airtime; quiet resentment builds |
+| **Compromising** <br> *middle ground* | Each side gives something up to reach an acceptable deal | The negotiation matters, but not enough for a long process; parties with equal power want different things; a temporary fix is needed under time pressure | Splitting the difference becomes a habit and better options go unexplored |
+| **Competing** <br> *assertive, less cooperative* | Holding to your view and pushing for it | A quick, decisive call is needed; an unpopular decision has to be made and owned; people, values, or commitments need protecting | Others stop raising concerns or bringing you bad news; you win the point and lose the relationship |
+| **Collaborating** <br> *assertive and cooperative* | Working together to find a solution that fully meets everyone's concerns | Both sides' concerns are too important to trade away; different knowledge needs to be combined; the decision only works with real buy-in; hard feelings need working through | Small issues get big meetings; everyone weighs in but it's unclear who makes the final call |
 
 : The five conflict modes {tbl-colwidths="[18,22,32,28]"}
 
@@ -32,6 +32,8 @@ Combining the two gives five modes of handling conflict. None of them is right o
 Collaborating means working together to understand everyone's concerns and look for solutions that meet them. It is a mode of navigating conflict, but it doesn't prescribe a particular decision making model. It does **not** mean everyone has to fully agree before anything moves forward, or that everyone necessarily gets a vote. Ultimately, one person may have the authority to decide. A team can collaborate deeply as they navigate disagreement and still be clear about who makes the final call.
 
 It also helps to distinguish **agreement** from **alignment**. Agreement can be surface-level: people may say yes in the meeting (or remain silent). But true alignment is a real, shared commitment to the decision. Decisions made without alignment tend to erode over time, as people quietly work around them. Effective processes surface questions and concerns *before* deciding, so that a decision, once made, sticks. (Adapted from [SSECR Module 3](https://lter.github.io/ssecr/module-03.html), LTER Network, CC BY-SA 4.0.)
+
+<img src="images/agreement-alignment.jpg" alt="Figure of two right-facing arrows filled with smaller arrows. The small arrows filling the large 'agreement' arrow mostly face right but there is a lot of variation. The small arrows filling the large 'alignment' arrow all face the same way as the larger arrow." width="50%"/>
 :::
 
 ### Tool Highlight: Conflict Styles Profile
