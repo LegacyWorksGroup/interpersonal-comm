@@ -19,21 +19,107 @@ Every mode is a tool. Problems come less from using any one mode than from using
 
 : Signs of over- and underuse {tbl-colwidths="[18,41,41]"}
 
+### Things to Try
+
+If your profile suggests you overuse or underuse a mode, here are some ways to stretch. Pick one or two that fit your situation; you don't need all of them.
+
+:::{.panel-tabset}
+### Avoiding
+
+**If you tend to overuse it**
+
+- Don't wait for tension to fade on its own. Raise it early, while it's small.
+- Talk about specific behaviors and needs, not personalities.
+- Go to the person directly before taking it to a supervisor or anyone else.
+- If you need time to process or prepare, say when you'll come back to it: *"Can we pick this up on Thursday?"* Postponing on purpose is different from avoiding.
+
+**If you tend to underuse it**
+
+- Before raising an issue, ask whether it's worth the group's time right now.
+- Move sensitive issues to a private conversation.
+- When emotions are running high, pause before you respond.
+- Let the people most directly involved handle issues that are really theirs.
+
+### Accommodating
+
+**If you tend to overuse it**
+
+- Name your own needs as part of what a good decision has to meet.
+- When you have doubts about a decision, ask a question tied to shared goals: *"Will this also work for our partners?"*
+- Give honest feedback with care, rather than softening it until the message disappears.
+- Notice if you tend to negotiate against yourself even before you get in the room - hear them out before your start making concessions. 
+- Treat resentment as a sign you may be giving up more than you can afford.
+
+**If you tend to underuse it**
+
+- Once you've been heard, support a decision that goes against you.
+- When others know more, or you realize you were wrong, say so.
+- Offer help to colleagues when they need it.
+- When a relationship needs repair, consider whether an apology would help.
+
+### Compromising
+
+**If you tend to overuse it**
+
+- Before splitting the difference, ask whether there's an option that meets more of everyone's interests.
+- Name what isn't up for trade, such as ethics, standards, or commitments to partners.
+- Set a date to revisit temporary fixes so they don't become permanent by default.
+
+**If you tend to underuse it**
+
+- For issues of moderate importance, accept a good-enough solution and save deep problem-solving for the issues that need it.
+- Agree on a fair standard first (split it evenly, take turns, ask a neutral expert), then apply it. *Getting to Yes* calls these *objective criteria* (Fisher, Ury, and Patton 2011).
+- Shrink a big issue to the specific piece in front of you, or agree to try something for a set period and see how it goes.
+
+### Competing
+
+**If you tend to overuse it**
+
+- Before you make your case, ask for others' concerns and say them back in your own words.
+- Ask yourself, *"What would I need to hear to change my mind?"*, and then listen for it.
+- Treat silence as a signal to check in, not as agreement.
+- Be clear about which decisions are yours to make and which are open for input.
+
+**If you tend to underuse it**
+
+- When you have doubts about an idea, raise them early. A simple question works: *"I'm not sure this meets our commitment to X. Can we check?"*
+- Be firm about what matters and flexible about how to get there. Pruitt and Rubin (1986) call this *firm flexibility*.
+- If you find it hard to speak up for your own interests, connect them to the interests of others you care about and negotiate on their behalf.
+- Agree on standards ahead of time, so holding to them later isn't personal.
+- When someone is talked over or treated disrespectfully, name it in the moment.
+
+### Collaborating
+
+**If you tend to overuse it**
+
+- Before opening a full problem-solving process, ask: *Is this issue worth the time?* Match the process to the stakes.
+- Name who decides and by when at the start.
+- Ask a small group to work through the details and bring back a recommendation.
+- Notice when an issue really is either/or, and agree on a fair way to decide.
+
+**If you tend to underuse it**
+
+- On important or complex issues, ask about interests before proposing solutions. Get curious.
+- Bring the people closest to the problem in early.
+- Before closing a decision, check whether anyone still has reservations.
+
+:::
+
 ### Team Patterns
 
 Teams have patterns too. When most people on a team share the same go-to modes, those modes shape the team's culture, for better and for worse. A few examples:
 
-- A team that leans toward **competing** may make decisions quickly, but quieter members may stop offering dissent, and the team may miss what they know.
+- A team that leans toward **competing** may make decisions quickly, but quieter members may stop offering dissent, and the team may miss out on learning from their ideas.
 - A team that leans toward **avoiding and accommodating** may feel warm and supportive, but tough issues can linger under the surface, and people may leave meetings with concerns they never voiced.
 - A team that leans toward **collaborating** may produce creative, well-supported solutions, but may spend more time than an issue deserves and struggle to close.
 
 Knowing a team's pattern helps it plan. A team that tends to avoid might close each meeting by asking, "What hasn't been said yet?" A team that tends to compete might agree to hear from everyone before anyone argues for a solution. The goal isn't to change who you are, but to **widen your range** so the team can choose the mode that fits the moment.
 
-### The Neutral Facilitator Habit
+### The Facilitator Habit
 
-Many of us spend our working days in a particular role: the neutral facilitator who holds space for others' disagreements, helps everyone feel heard, and steers toward collaborative outcomes. Those are real strengths. But habits from our professional role can follow us into our own conflicts, where we may find ourselves holding space when we need to take a position, or smoothing things over when something needs to be named.
+In our work, many of us spend a lot of time playing a particular role: the facilitator who holds space for others' disagreements, helps everyone feel heard, and steers toward collaborative outcomes. Those are real strengths. But habits from our professional role can follow us into our own conflicts, where we may find ourselves holding space when we need to take a position, or smoothing things over when something needs to be named.
 
-*What does your facilitator habit do to how you handle your own conflicts?*
+*How does your facilitator habit influence how you handle your own conflicts?*
 
 ::::{.callout-warning icon="false"}
 ### {{<fa rocket >}} Activity: Speed vs. Trust
@@ -43,20 +129,21 @@ Many of us spend our working days in a particular role: the neutral facilitator 
 
 Six months into a collaborative planning process, the group has agreed on shared goals and is halfway through gathering input from partners and community members. Today's meeting was planned to review what the group has heard so far and to start drafting criteria for choosing projects.
 
-Instead, a large conservation NGO arrives with a fully drafted list of priority projects and asks the group to adopt it today so it can start applying for funding next month. Its director keeps pushing for a vote: "We've talked enough; the landscape can't wait."
+But at the meeting, one of the members from a large conservation NGO arrives with a fully drafted list of priority projects and asks the group to adopt it today so they can start applying for funding next month. The NGO director keeps pushing for a vote: "We've talked enough; the landscape can't wait."
 
 Several partners go quiet. One of them sends you a private message: she's uncomfortable with some of the proposed priorities and needs to run this by her team before agreeing to anything.
 
-You're the facilitator, and the meeting has 20 minutes left.
+You're the facilitator, and the meeting has 30 minutes left.
 
 ### **Part 2** Discussion
 
 As a whole group (10 min):
 
-1. What mode is the director using? What need is behind it?
-2. What would the cost be of overusing that mode here, and of the group overusing avoiding?
-3. As the facilitator, which mode is pulling at you right now: accommodating the director, avoiding the conflict, competing to hold the line?
+1. What conflict mode is the director using? What need is behind it?
+2. What would the cost be of overusing that mode here, and of the group overusing avoiding or accommodating?
+3. As the facilitator, which mode is pulling at you right now: accommodating the director, avoiding the conflict, competing to hold the line on process?
 4. What would moving at the speed of trust look like, while still taking the director's deadline seriously?
+5. What's your first move?
 
 ### **Part 3** What Was Going On
 
@@ -64,7 +151,7 @@ The director has a real deadline: a state funding window closes in six weeks, an
 
 Some of the smaller partners have seen this before with large outside groups, and they are deciding how much to trust the process.
 
-*Does knowing this change how you'd respond?*
+*How closely does this align with your initial read of the situation? Does knowing this change how you'd respond?*
 :::
 ::::
 
@@ -79,6 +166,7 @@ On your own (4 min), look back at your profile.
 - *Your go-to mode:* When does it serve you well? When has it cost you, or others?
 - *Your stretch mode:* Where might it help you right now? What makes it hard to use?
 - *Where does your profile shift?* Do you handle conflict differently with your own team, with clients, or in collaboratives you facilitate?
+- *What's one thing to try?* Choose one idea from [Things to Try](#things-to-try) for your go-to or stretch mode. Where might you use it in the next two weeks?
 
 ### **Part 2** Draft a Personal Commitment
 
