@@ -34,6 +34,10 @@ After completing this module you will be able to:
 - Identify common ground amid real differences and invent solutions for mutual gain
 :::
 
+<div style="display: flex; justify-content: center;"> 
+<iframe width="560" height="380" src="https://docs.google.com/presentation/d/1EdHOUOFP6sYGRUE7RAxGwTCsPBMolYizuIYbQ7BuDKY/preview?" frameborder="0" allowfullscreen></iframe>
+</div> 
+
 {{< include -why-plan.qmd >}}
 
 {{< include -conflict-modes.qmd >}}
