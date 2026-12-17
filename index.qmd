@@ -6,7 +6,7 @@ title: "Series Overview"
 
 <img src="content/images/logo_lwg-long.png" alt="Logo for LegacyWorks Group" width="30%" align="right"/>
 
-{{< fa person-digging >}} Under construction; check back later
+Whether you are a seasoned professional or a new team member, this series will provide you opportunities to deepen your skills in interpersonal communication, offering practice in giving and receiving feedback, navigating conflict and communicating clearly and compassionately. 
 
 <br>
 
@@ -17,9 +17,10 @@ After completing this series, participants will be able to:
 
 - **Recognize** the diversity of thinking and work style preferences across their team and understand how these preferences help shape workplace expectations and behaviors
 - **Co-develop** supportive working agreements for their collaborative teams
+- **Understand** the benefits of candid communication
+- **Increase** awareness of one’s own emotions, assumptions, and habitual reactions in challenging conversations
 - **Build** skills in listening for understanding and engaging with empathy and curiosity
 - **Recognize** common modes for handling conflict and which situations they are suited to
-- **Increase** awareness of one’s own emotions, assumptions, and habitual reactions in challenging conversations
 - **Practice** separating people from the problem, reducing defensiveness and personalization when navigating conflict
 - **Learn** techniques for listening actively and seeking common ground amid real differences
 
@@ -45,9 +46,9 @@ This series is made up of three 2.5 hour live sessions, offered monthly, October
 
 | **Date** | **Series** | **Primary Instructor** |
 |:-----:|:-----------------|:---------|
-| Oct. 1, 2026 | 1. Understanding Your Team: Thinking and Working Styles, Working Agreements | <span style="color:#4AB2CB">{{< fa people-group >}} Carrie Kappel </span> |
-| Nov. 5, 2026 | 2. Clear Communication, Courageous Conversations | <span style="color:#4AB2CB">{{< fa people-group >}} Carrie Kappel </span> |
-| Dec. 3, 2026 | 3. Planning for and Navigating Conflict | <span style="color:#4AB2CB">{{< fa people-group >}} Carrie Kappel </span> |
+| Oct. 8, 2026 | 1. Understanding Your Team: Thinking and Working Styles, Working Agreements | <span style="color:#4AB2CB">{{< fa people-group >}} Carrie Kappel </span> |
+| Nov. 12, 2026 | 2. Clear Communication, Courageous Conversations | <span style="color:#4AB2CB">{{< fa people-group >}} Carrie Kappel </span> |
+| Dec. 10, 2026 | 3. Planning for and Navigating Conflict | <span style="color:#4AB2CB">{{< fa people-group >}} Carrie Kappel </span> |
 
 :::
 
